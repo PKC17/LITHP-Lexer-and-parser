@@ -1,0 +1,83 @@
+(42
+-15
+t
+foo
+bar123
+list.
+append.
+
+()
+( )
+
+(a)
+(a b c)
+(1 2 3)
+(foo bar baz)
+
+(a 1 b 2 c)
+(1 foo (2 bar) 3)
+
+(a (b c) d)
+((a b) (c d))
+(a (b (c (d))))
+
+(+ 1 2)
+(- 5 3)
+(* 2 4)
+(div 10 2)
+(mod 10 3)
+
+(= 1 1)
+(< 1 2)
+(> 3 2)
+(<= 2 2)
+(>= 3 3)
+(=/= 4 5)
+
+(myvar)
+(abc123)
+(test.)
+(list. append. pair.)
+
+(quote a)
+(atom a)
+(eq a b)
+(cons 1 2)
+(cond (t 1))
+
+(lambda (x) (+ x 1))
+(label f (lambda (x) x))
+(defun f (x) (+ x 1))
+
+(car x)
+(cdr x)
+(cadr x)
+(caddr x)
+(cdadr x)
+
+(cons 1 (cons 2 (cons 3 ())))
+(lambda (x y) (cons x y))
+(defun add (x y) (+ x y))
+
+(a b (c d) (+ 1 2) (cons x y))
+((lambda (x) (+ x 1)) 5)
+
+(a ; inline comment
+ b c)
+
+(a ;; indented comment
+ (b c))
+
+;;; full line comment
+(a b c)
+
+;;;; file header style comment
+(a (b c) d)
+
+(a    b     c)
+(   a   (  b   c )   d   )
+
+	(0)
+(-0)
+(000123)
+(a ()))
